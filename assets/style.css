@@ -386,3 +386,52 @@ form button.btn{border:0;cursor:pointer;font:inherit;font-weight:700;justify-sel
   .uc-foot{margin-top:52px;font-size:16px;letter-spacing:.03em}
 }
 @media (prefers-reduced-motion:reduce){.uc-browser.in .uc-q,.uc-browser.in .uc-a{animation:none}}
+
+/* ---------- top page: corporate housing (2026-12) ---------- */
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+.hero-btns .btn{margin-top:0;padding:17px 34px}
+.hero-btns .btn.line{background:rgba(255,255,255,.08);backdrop-filter:blur(2px)}
+.trust{background:#fff;border-bottom:1px solid var(--line)}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.trust .wrap>div{display:grid;grid-template-columns:auto 1fr;column-gap:16px;align-items:center;padding:34px 22px}
+.trust .wrap>div+div{border-left:1px solid var(--line)}
+.trust .ic{grid-row:span 2}
+.trust .ic svg{width:46px;height:46px;padding:10px}
+.trust b{font-size:15.5px;font-weight:900;line-height:1.5}
+.trust small{font-size:12px;color:var(--ink-2);line-height:1.6}
+.tile p{font-size:14px;opacity:.85;margin-bottom:4px}
+.profile{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:72px;align-items:start}
+.profile table.info{background:#fff}
+.profile table.info th,.profile table.info td{padding:18px 20px;font-size:14px}
+.profile table.info th{width:150px}
+.others{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.others a{border:1px solid var(--line);padding:26px 30px;display:flex;flex-direction:column;gap:4px;position:relative;transition:border-color .2s}
+.others a::after{content:"→";position:absolute;right:26px;top:50%;transform:translateY(-50%);color:var(--accent);font-family:"Inter"}
+.others a:hover{border-color:var(--accent)}
+.others b{font-size:16px;font-weight:900}
+.others span{font-size:13px;color:var(--ink-2);padding-right:30px}
+.cta .btns .btn{margin-top:40px}
+.cta-tel{margin-top:28px;font-size:14px}
+.cta-tel a{font-family:"Inter";font-weight:700;font-size:18px;letter-spacing:.04em;border-bottom:1px solid rgba(255,255,255,.5)}
+@media (max-width:960px){
+  .hero-btns{flex-direction:column;align-items:flex-start;gap:10px;margin-top:28px}
+  .hero-btns .btn{padding:14px 26px;font-size:14px}
+  .trust .wrap{grid-template-columns:1fr 1fr;padding:0}
+  .trust .wrap>div{padding:22px 16px;column-gap:12px}
+  .trust .wrap>div:nth-child(3){border-left:0}
+  .trust .wrap>div:nth-child(n+3){border-top:1px solid var(--line)}
+  .trust .ic svg{width:38px;height:38px;padding:8px}
+  .trust b{font-size:13.5px}
+  .trust small{font-size:11px}
+  .profile{grid-template-columns:1fr;gap:36px}
+  .profile table.info th{width:96px;padding:16px 12px}
+  .profile table.info td{padding:16px 12px}
+  .others{grid-template-columns:1fr}
+  .cta .btns{flex-direction:column;align-items:center;gap:0}
+  .cta .btns .btn{margin-top:16px}
+}
+.nav a{white-space:nowrap}
+@media (min-width:961px) and (max-width:1240px){.nav{gap:22px;font-size:13px}.hd .wrap{padding:0 28px}}
+@media (min-width:961px) and (max-width:1180px){.trust .wrap{grid-template-columns:1fr 1fr}.trust .wrap>div:nth-child(3){border-left:0}.trust .wrap>div:nth-child(n+3){border-top:1px solid var(--line)}}
+br.sp{display:none}
+@media (max-width:960px){br.sp{display:inline}.hero h1{font-size:clamp(30px,9.2vw,44px)}}

@@ -10,11 +10,11 @@
     '<a class="logo" href="' + root + 'index.html"><i></i><b>CREATE GROUND</b></a>' +
     '<button class="menu-btn" aria-label="メニュー"><span></span></button>' +
     '<nav class="nav">' +
-    '<a href="' + root + 'index.html#story">私たちについて</a>' +
-    '<a href="' + root + 'index.html#business">事業内容</a>' +
-    '<a href="' + root + 'housing/index.html">不動産事業</a>' +
-    '<a href="' + root + 'news/index.html">お知らせ</a>' +
+    '<a href="' + root + 'housing/service.html">サービス</a>' +
+    '<a href="' + root + 'housing/partners.html">オーナー様へ</a>' +
+    '<a href="' + root + 'housing/residents.html">入居をご希望の方へ</a>' +
     '<a href="' + root + 'company.html">会社概要</a>' +
+    '<a href="' + root + 'news/index.html">お知らせ</a>' +
     '<a class="cta" href="' + root + 'contact.html">お問い合わせ</a>' +
     '</nav></div></header>';
 
