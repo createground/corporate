@@ -435,3 +435,7 @@ form button.btn{border:0;cursor:pointer;font:inherit;font-weight:700;justify-sel
 @media (min-width:961px) and (max-width:1180px){.trust .wrap{grid-template-columns:1fr 1fr}.trust .wrap>div:nth-child(3){border-left:0}.trust .wrap>div:nth-child(n+3){border-top:1px solid var(--line)}}
 br.sp{display:none}
 @media (max-width:960px){br.sp{display:inline}.hero h1{font-size:clamp(30px,9.2vw,44px)}}
+.pcards.four{grid-template-columns:repeat(4,1fr);gap:24px}
+.pcards.four h3{font-size:19px}
+@media (min-width:961px) and (max-width:1180px){.pcards.four{grid-template-columns:1fr 1fr}}
+@media (max-width:960px){.pcards.four{grid-template-columns:1fr}}
