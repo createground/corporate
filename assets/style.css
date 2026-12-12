@@ -439,3 +439,17 @@ br.sp{display:none}
 .pcards.four h3{font-size:19px}
 @media (min-width:961px) and (max-width:1180px){.pcards.four{grid-template-columns:1fr 1fr}}
 @media (max-width:960px){.pcards.four{grid-template-columns:1fr}}
+/* founders from overseas (2026-12) */
+.others{grid-template-columns:repeat(3,1fr)}
+.founders{background:#fff;border:1px solid var(--line);padding:48px 52px;display:grid;grid-template-columns:1fr 1.2fr;gap:24px 56px}
+.founders-head .en{color:var(--accent);font-family:"Inter";font-size:12px;letter-spacing:.15em;font-weight:700;margin-bottom:8px}
+.founders-head h2{font-size:24px;font-weight:900;margin-bottom:14px}
+.founders-head p{font-size:14px;color:var(--ink-2);line-height:1.9}
+.founders-head .en-line{font-family:"Inter";font-size:13px;margin-top:8px}
+.founders-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:18px}
+.founders-list li{border-left:3px solid var(--accent);padding-left:16px;display:flex;flex-direction:column;gap:4px}
+.founders-list b{font-size:15px;font-weight:900}
+.founders-list span{font-size:13px;color:var(--ink-2);line-height:1.8}
+.founders-note{grid-column:1/-1;font-size:12px;color:var(--ink-2);margin:0}
+@media (min-width:961px) and (max-width:1180px){.others{grid-template-columns:1fr 1fr}}
+@media (max-width:960px){.others{grid-template-columns:1fr}.founders{grid-template-columns:1fr;padding:32px 24px}}
